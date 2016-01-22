@@ -28,9 +28,8 @@ Two ways of installation are described below:
     pip install django django-bootstrap3 django-tables2 mysqlclient
 
 ## Copy Virtualenv from one Machine
-- Create the database
 - Copy the Python-3.5 directory from original installation
-- Copy the virtualenv from original installation
+- Copy the virtualenv from original installation (excluding the project folder)
 
 ## Final Steps for both Ways of Installing
 
