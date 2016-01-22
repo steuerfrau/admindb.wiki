@@ -1,4 +1,7 @@
 # Installation
+Two ways of installation are described below. 
+1 Complete installation on Debian Wheezy
+2 Copy virtualenv from one machine to another
 
 ## On Debian Wheezy Installation into Home Directory
 
@@ -23,6 +26,13 @@
     virtualenv -p /home/desame01/opt/bin/python3.5 ~/django-py35
     source ~/django-py35/bin/activate
     pip install django django-bootstrap3 django-tables2 mysqlclient
+
+## Copy Virtualenv from one Machine
+- Create the database
+- Copy the Python-3.5 directory from original installation
+- Copy the virtualenv from original installation
+
+## Final Steps for both Ways of Installing
 
 ### Clone repository
     aptitude install git
