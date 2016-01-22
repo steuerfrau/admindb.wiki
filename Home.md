@@ -1,7 +1,7 @@
 # Installation
 Two ways of installation are described below:
-1. Complete installation on Debian Wheezy
-1. Copy virtualenv from one machine to another
+1.Complete installation on Debian Wheezy
+1.Copy virtualenv from one machine to another
 
 ## On Debian Wheezy Installation into Home Directory
 
