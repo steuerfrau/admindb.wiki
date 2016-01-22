@@ -3,8 +3,7 @@
 ## On Debian Wheezy Installation into Home Directory
 
 ### Compile Python 3.5
-    sudo aptitude install sudo aptitude apt-file wget vim man zlib1g-dev libssl-dev openssl build-essential mysql-server libmysqlclient-dev python-virtualenv python3 python-pip pytho
-n3-pip
+    sudo aptitude install sudo aptitude apt-file wget vim man zlib1g-dev libssl-dev openssl build-essential mysql-server libmysqlclient-dev python-virtualenv python3 python-pip python3-pip
 
     mkdir ~/src
     cd ~/src
