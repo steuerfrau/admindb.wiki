@@ -3,37 +3,38 @@
 ## On Debian Wheezy Installation into Home Directory
 
 ### Compile Python 3.5
-sudo aptitude install sudo aptitude apt-file wget vim man zlib1g-dev libssl-dev openssl build-essential mysql-server libmysqlclient-dev python-virtualenv python3 python-pip pytho
+    sudo aptitude install sudo aptitude apt-file wget vim man zlib1g-dev libssl-dev openssl build-essential mysql-server libmysqlclient-dev python-virtualenv python3 python-pip pytho
 n3-pip
 
-mkdir ~/src
-cd ~/src
-wget https://www.python.org/ftp/python/3.5.1/Python-3.5.1.tar.xz
-tar -xvJf Python-3.5.1.tar.xz
-cd Python-3.5.1
-./configure --prefix /home/melly/opt/  --with-ensurepip=install
-make && make altinstall
+    mkdir ~/src
+    cd ~/src
+    wget https://www.python.org/ftp/python/3.5.1/Python-3.5.1.tar.xz
+    tar -xvJf Python-3.5.1.tar.xz
+    cd Python-3.5.1
+    ./configure --prefix /home/melly/opt/  --with-ensurepip=install
+    make && make altinstall
 
 ### Update PIP Packages
-sudo pip install -U pip
-# pip install -U setuptools
-sudo pip install -U virtualenv
+
+    sudo pip install -U pip
+    # pip install -U setuptools
+    sudo pip install -U virtualenv
 
 ### Create Virtualenv
-virtualenv -p /home/desame01/opt/bin/python3.5 ~/django-py35
-source ~/django-py35/bin/activate
-pip install django django-bootstrap3 django-tables2 mysqlclient
+    virtualenv -p /home/desame01/opt/bin/python3.5 ~/django-py35
+    source ~/django-py35/bin/activate
+    pip install django django-bootstrap3 django-tables2 mysqlclient
 
 ### Clone repository
-aptitude install git
-git config --global user.name "Surname Name"
-git config --global user.email "bla@blubb.de"
-git config --global credential.helper cache
-git config --global credential.helper 'cache --timeout=3600'
-mkdir -p ~/django-py35/projects
-cd ~/django-py35/projects
+    aptitude install git
+    git config --global user.name "Surname Name"
+    git config --global user.email "bla@blubb.de"
+    git config --global credential.helper cache
+    git config --global credential.helper 'cache --timeout=3600'
+    mkdir -p ~/django-py35/projects
+    cd ~/django-py35/projects
 
-git clone https://github.com/mdesaive/admindb.git
+    git clone https://github.com/mdesaive/admindb.git
 
 ### Create Database
 TODO
@@ -42,8 +43,8 @@ TODO
 TODO
 
 ### Test the Server
-cd ~/django-py35/projects/admindb/
-python manage.py runserver 0.0.0.0:8000
+    cd ~/django-py35/projects/admindb/
+    python manage.py runserver 0.0.0.0:8000
 
 Now connect to your via Webbrowser:
 
