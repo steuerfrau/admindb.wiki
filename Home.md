@@ -48,7 +48,7 @@ TODO
 Now connect to your via Webbrowser:
 
 Example given:
--http://192.168.110.42:8000/admin/
--http://192.168.110.42:8000/system/userfeature_list
--http://192.168.110.42:8000/system/system_list
--http://192.168.110.42:8000/system/area_list
+- http://192.168.110.42:8000/admin/
+- http://192.168.110.42:8000/system/userfeature_list
+- http://192.168.110.42:8000/system/system_list
+- http://192.168.110.42:8000/system/area_list
