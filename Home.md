@@ -74,7 +74,11 @@ Or dump of existing DB:
 
     (src) mysqldump -u django -p admin > ~/django-dbdump.sql
     (dst) scp 192.168.110.42:/home/desame01/django-dbdump.sql .
-    (dst) mysql
+    (dst) mysql -u root -p
+    create database admindb;
+    grant all privileges on admindb.* to django@localhost identified by 'my_user_pass';
+    quit
+    (dst) mysql -u django -p admindb < django-dbdump.sql
 
 
 ### Create Superuser
