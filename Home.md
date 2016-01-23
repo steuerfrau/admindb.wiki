@@ -32,6 +32,7 @@ This procedure only works, if on both machines exactly the same paths are used f
 
 ### Install Necessary Packages
 At least those packages should be installed for conveniance, but are not explicitly required:
+
     # apt-get install sudo aptitude apt-file wget vim man 
     # usermod -a -G sudo myuser
 
