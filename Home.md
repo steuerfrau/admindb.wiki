@@ -64,7 +64,18 @@ Copy the two tar files to destination machine. For example by using the followin
     git clone https://github.com/mdesaive/admindb.git
 
 ### Create Database
+  
+    sudo aptitude install mysql-server
+
+Either via Django Migrations
 TODO
+
+Or dump of existing DB:
+
+    (src) mysqldump -u django -p admin > ~/django-dbdump.sql
+    (dst) scp 192.168.110.42:/home/desame01/django-dbdump.sql .
+    (dst) mysql
+
 
 ### Create Superuser
 TODO
