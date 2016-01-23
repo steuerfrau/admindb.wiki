@@ -38,7 +38,7 @@ At least those packages should be installed for conveniance, but are not explici
 ### Prepare Tar Files on Source Machine
     cd /home/desame01
     tar -czvf home-opt.tgz ./opt
-    tar -czvf home-django-py35.tgz --exclude "./django-py35/projects/" ./django-py35/
+    tar -czvf home-django-py35.tgz --exclude "./django-py35/projects/*" ./django-py35/
 
 ### Copy Tar Files
 Copy the two tar files to destination machine. For example by using the following command on the destination machine:
