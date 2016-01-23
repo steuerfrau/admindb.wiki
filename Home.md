@@ -42,6 +42,7 @@ At least those packages should be installed for conveniance, but are not explici
 
 ### Copy Tar Files
 Copy the two tar files to destination machine. For example by using the following command on the destination machine:
+    
     scp 192.168.110.42:/home/user/home*.tgz .
 
 ### Unpack Tar Files
