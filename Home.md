@@ -28,8 +28,26 @@ Two ways of installation are described below:
     pip install django django-bootstrap3 django-tables2 mysqlclient
 
 ## Copy Virtualenv from one Machine
-- Copy the Python-3.5 directory from original installation
-- Copy the virtualenv from original installation (excluding the project folder)
+This procedure only works, if on both machines exactly the same paths are used for virtualenv and to the Python binary at /home/user/django-py35.
+
+### Install Necessary Packages
+At least those packages should be installed for conveniance, but are not explicitly required:
+    # apt-get install sudo aptitude apt-file wget vim man 
+    # usermod -a -G sudo myuser
+
+### Prepare Tar Files on Source Machine
+    cd /home/desame01
+    tar -czvf home-opt.tgz ./opt
+    tar -czvf home-django-py35.tgz --exclude "./django-py35/projects/" ./django-py35/
+
+### Copy Tar Files
+Copy the two tar files to destination machine. For example by using the following command on the destination machine:
+    scp 192.168.110.42:/home/user/home*.tgz .
+
+### Unpack Tar Files
+    cd /home/user
+    tar -xzvf home-opt.tgz
+    tar -xzvf ./django-py35/
 
 ## Final Steps for both Ways of Installing
 
