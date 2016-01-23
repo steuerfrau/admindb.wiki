@@ -69,6 +69,14 @@ TODO
 ### Create Superuser
 TODO
 
+### Change DB Authentication Settings
+    
+    cd admindb/admin
+    cp settings_secret.py.template  settings_secret.py
+
+And edit it for your site.
+    
+
 ### Test the Server
     cd ~/django-py35/projects/admindb/
     python manage.py runserver 0.0.0.0:8000
