@@ -79,6 +79,10 @@ Either via Django Migrations
     cd admindb/admin
     cp settings_secret.py.template settings_secret.py
 
+    cd ..
+    python manage.py migrate
+    python runserver 0.0.0.0:8000
+
 Edit settings_secret.py to your needs.
 
 Or dump of existing DB:
