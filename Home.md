@@ -69,7 +69,17 @@ Copy the two tar files to destination machine. For example by using the followin
     sudo aptitude install mysql-server
 
 Either via Django Migrations
-TODO
+
+    mysql -u root -p
+
+    create database admindb;
+    grant all privileges on admindb.* to django@localhost identified by 'my_user_pass';
+    quit
+
+    cd admindb/admin
+    cp settings_secret.py.template settings_secret.py
+
+Edit settings_secret.py to your needs.
 
 Or dump of existing DB:
 
