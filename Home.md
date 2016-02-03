@@ -81,9 +81,6 @@ Either via Django Migrations
 
     cd ..
     python manage.py migrate
-    python runserver 0.0.0.0:8000
-
-Edit settings_secret.py to your needs.
 
 Or dump of existing DB:
 
@@ -97,7 +94,8 @@ Or dump of existing DB:
 
 
 ### Create Superuser
-TODO
+
+    python manage.py createsuperuser
 
 ### Change DB Authentication Settings
     
