@@ -23,12 +23,12 @@ Two ways of installation are described below:
     sudo pip install -U virtualenv
 
 ### Create Virtualenv
-    virtualenv -p ~/opt/bin/python3.5 ~/django-py35
-    source ~/django-py35/bin/activate
+    virtualenv -p ~/opt/bin/python3.5 ~/dev/django-py35
+    source ~/dev/django-py35/bin/activate
     pip install django django-bootstrap3 django-tables2 mysqlclient
 
 ## Copy Virtualenv from one Machine
-This procedure only works, if on both machines exactly the same paths are used for virtualenv and to the Python binary at /home/user/django-py35.
+This procedure only works, if on both machines exactly the same paths are used for virtualenv and to the Python binary at /home/user/dev/django-py35.
 
 ### Install Necessary Packages
 At least those packages should be installed for conveniance, but are not explicitly required:
@@ -39,7 +39,7 @@ At least those packages should be installed for conveniance, but are not explici
 ### Prepare Tar Files on Source Machine
     cd ~
     tar -czvf home-opt.tgz ./opt
-    tar -czvf home-django-py35.tgz --exclude "./django-py35/projects/*" ./django-py35/
+    tar -czvf home-django-py35.tgz --exclude "./dev/django-py35/projects/*" ./dev/django-py35/
 
 ### Copy Tar Files
 Copy the two tar files to destination machine. For example by using the following command on the destination machine:
@@ -49,7 +49,7 @@ Copy the two tar files to destination machine. For example by using the followin
 ### Unpack Tar Files
     cd /home/user
     tar -xzvf home-opt.tgz
-    tar -xzvf ./django-py35/
+    tar -xzvf ./dev/django-py35/
 
 ## Final Steps for both Ways of Installing
 
@@ -59,8 +59,8 @@ Copy the two tar files to destination machine. For example by using the followin
     git config --global user.email "bla@blubb.de"
     git config --global credential.helper cache
     git config --global credential.helper 'cache --timeout=3600'
-    mkdir -p ~/django-py35/projects
-    cd ~/django-py35/projects
+    mkdir -p ~/dev/django-py35/projects
+    cd ~/dev/django-py35/projects
 
     git clone https://github.com/mdesaive/admindb.git
 
@@ -106,7 +106,7 @@ And edit it for your site.
     
 
 ### Test the Server
-    cd ~/django-py35/projects/admindb/
+    cd ~/dev/django-py35/projects/admindb/
     python manage.py runserver 0.0.0.0:8000
 
 Now connect to your via Webbrowser:
