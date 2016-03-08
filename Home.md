@@ -13,7 +13,7 @@ Two ways of installation are described below:
     wget https://www.python.org/ftp/python/3.5.1/Python-3.5.1.tar.xz
     tar -xvJf Python-3.5.1.tar.xz
     cd Python-3.5.1
-    ./configure --prefix /home/myuser/opt/  --with-ensurepip=install
+    ./configure --prefix ~/opt/  --with-ensurepip=install
     make && make altinstall
 
 ### Update PIP Packages
@@ -23,7 +23,7 @@ Two ways of installation are described below:
     sudo pip install -U virtualenv
 
 ### Create Virtualenv
-    virtualenv -p /home/myuser/opt/bin/python3.5 ~/django-py35
+    virtualenv -p ~/opt/bin/python3.5 ~/django-py35
     source ~/django-py35/bin/activate
     pip install django django-bootstrap3 django-tables2 mysqlclient
 
@@ -37,7 +37,7 @@ At least those packages should be installed for conveniance, but are not explici
     # usermod -a -G sudo myuser
 
 ### Prepare Tar Files on Source Machine
-    cd /home/myuser
+    cd ~
     tar -czvf home-opt.tgz ./opt
     tar -czvf home-django-py35.tgz --exclude "./django-py35/projects/*" ./django-py35/
 
@@ -85,7 +85,7 @@ Either via Django Migrations
 Or dump of existing DB:
 
     (src) mysqldump -u django -p admin > ~/django-dbdump.sql
-    (dst) scp 192.168.110.42:/home/myuser/django-dbdump.sql .
+    (dst) scp 192.168.110.42:~/django-dbdump.sql .
     (dst) mysql -u root -p
     create database admindb;
     grant all privileges on admindb.* to django@localhost identified by 'my_user_pass';
