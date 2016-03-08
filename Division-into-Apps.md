@@ -1,5 +1,5 @@
 
-    itservice (itservice, group, distribution)
+    itservice (itservice, group, distribution, type)
       medneo_specific (center_requirement)
       systems (computer, container, virtual_machine, landspace)
         hardware (cpu, nic, disk, mainboard, ...)
