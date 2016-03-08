@@ -1,7 +1,7 @@
 
     itservice (itservice, group, distribution)
       medneo_specific (center_requirement)
-      systems (computer, container, virtual_machine)
+      systems (computer, container, virtual_machine, landspace)
         hardware (cpu, nic, disk, mainboard, ...)
           linux_storage (harddisk, partition, sw_raid, luks_crypt, lvm_vg, lvm_lv, drbd, filesystem)
             backups ()
